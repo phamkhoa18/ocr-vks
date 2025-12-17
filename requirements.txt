@@ -1,0 +1,16 @@
+# Requirements for Text Correction API
+# Model: OpenAI GPT-4o-mini
+
+# OpenAI API
+openai>=1.0.0
+
+# API Framework
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Testing (optional, chỉ cần nếu chạy test_api.py)
+requests>=2.31.0
+
